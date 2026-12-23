@@ -1,0 +1,30 @@
+$primary: #3c87f8;
+$secondary:#171717;
+$light-bg:#eff6ff;
+$white: #ffffff;
+$gray-700: #7d7d7d;
+$gray-800: #44494e;
+$gray-900: #212529;
+$black:    #000;
+$primary-text-emphasis:shade-color($primary, 60%) !default;
+
+
+$font-space: "Space Grotesk", sans-serif;
+$font-mulish: "Mulish", sans-serif;
+$font-jost: "Jost", sans-serif;
+$font-script: "Alex Brush", cursive;
+
+$border-radius: 20px;
+$section-padding: 40px;
+
+$spacer: 1rem; 
+$spacers: (
+  0: 0,
+  1: $spacer * 0.25,
+  2: $spacer * 0.5,
+  3: $spacer,
+  4: $spacer * 1.5,
+  5: $spacer * 3,
+  6: $spacer * 4,
+  7: $spacer * 6,
+);

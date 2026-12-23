@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Travelsy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Space+Grotesk:wght@300..700&display=swap"
+    rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.bunny.net">
+  <link href="https://fonts.bunny.net/css?family=alex-brush:400" rel="stylesheet" />
+
+  <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
+    />
+
+  <script type="module" src="./js/main.js"></script>
+</head>
+
+<body>
+
+  <!-- Main Container -->
+
+  <header>
+
+    <!-- Top Bar -->
+    <div class="top-bar d-flex bg-dark d-flex flex-wrap">
+
+      <div class="top-left d-flex align-items-center align-item-center justify-content-center gap-3 bg-primary">
+        <img src="./images/icon/call icon.svg" alt="Call">
+        <span>+1 1234567890</span>
+
+        <img src="./images/icon/sms.svg" alt="Email">
+        <span>example@gmail.com</span>
+      </div>
+
+      <div class="top-right d-flex flex-grow-1 align-items-center justify-content-center gap-2 pe-2 bg-dark text-white">
+
+        <img src="./images/icon/Vector.svg" alt="User" class="rounded-circle bg-white p-1">
+
+        <span>Login / Register |</span>
+
+        <a href="#" class="social-link">
+          <img src="./images/icon/facebook.svg" alt="Facebook" class="rounded-circle bg-white p-1">
+        </a>
+
+        <a href="#" class="social-link">
+          <img src="./images/icon/twiter.svg" alt="Twitter" class="rounded-circle bg-white p-1">
+        </a>
+
+        <a href="#" class="social-link">
+          <img src="./images/icon/youtube.svg" alt="Youtube" class="rounded-circle bg-white p-1">
+        </a>
+
+        <a href="#" class="social-link">
+          <img src="./images/icon/insta.svg" alt="Instagram" class="rounded-circle bg-white p-1">
+        </a>
+
+      </div>
+    </div>
+
+    <!-- Navbar -->
+    <div class="container">
+      <nav class="navbar navbar-expand-lg">
+
+        <a class="navbar-brand" href="#">
+          <span class="text-primary">Travel</span>sy
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+          <ul class="navbar-nav mx-auto gap-lg-5 gap-2 mb-2 mb-lg-0 text-center">
+
+            <li class="nav-item">
+              <a class="nav-link active text-center text-primary" href="#">
+                Home
+                <img src="./images/icon/dot.svg" alt="" class="d-block mx-auto">
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link about-link" href="#">About Us</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link about-link" href="#">Host A Venue</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link about-link" href="#">Hotels</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link about-link" href="#">Blog</a>
+            </li>
+          </ul>
+
+          <form class="d-flex align-items-center gap-3" role="search">
+
+            <a href="#" class="search-link border border-primary rounded-circle">
+              <img src="./images/icon/ri_search-line.svg" alt="Search">
+            </a>
+
+            <button class="contact-btn btn btn-primary text-white rounded-pill px-3 d-flex align-items-center gap-2">
+              Contact Us
+              <img src="./images/icon/call icon.svg" alt="Phone" class="call-icon">
+            </button>
+          </form>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main>
+
+    <!-- Hero Section -->
+    <div class="container">
+      <section class=" container py-5">
+
+        <div class="row align-items-center g-4">
+
+          <div class="col-lg-5 col-md-12 text-center text-lg-start">
+
+            <p class="script mb-0">Relax & Enjoy the Vacation</p>
+
+            <h1 class="fw-bold display-5 mb-3">
+              Choose <span class="text-primary travelsy-font">Travelsy</span>
+              To Book Your Hotel
+            </h1>
+
+            <p class="lh-base">
+              Lorem ipsum dolor sit amet consectetur.
+              Hac consequat hac arcu sed. Lectus ante
+              ut in mattis ornare commodo nisi. Tortor
+              tincidunt fames quam fusce convallis
+              eget pulvinar.
+            </p>
+
+            <button class="btn btn-primary text-white rounded-pill px-3 py-2 mt-3">
+              Make Reservation
+              <img src="./images/icon/uis_calender.svg" alt="">
+            </button>
+
+          </div>
+
+          <div class="col-lg-7 col-md-12">
+
+            <div class="row align-items-center g-3 hero-images">
+
+              <div class="col-6">
+                <img src="./images/banner/image1.jpg" class="img-fluid rounded hero-img-top mb-3" alt="Travel">
+                <img src="./images/destination/image3.jpg" class="img-fluid rounded hero-img-bottom mb-3" alt="Travel">
+              </div>
+              <div class="col-6">
+                <img src="./images/destination/image2.jpg" class="img-fluid rounded hero-img-right mb-3" alt="Travel">
+              </div>
+
+              <div class="join-circle">
+                <img src="./images/banner/Group 8742.svg" alt="join now">
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Search Form -->
+
+      <section class="py-4">
+        <div class="bg-white shadow  rounded-pill rounded-4 p-3 p-md-4 border border-tertiary">
+
+          <div class="row align-items-center g-3">
+
+            <div class="col-lg-3 col-md-4 col-sm-12">
+              <input type="text" class="form-control rounded-pill border border-primary text-center"
+                placeholder="Type Of Venue*">
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-12">
+              <input type="text" class="form-control rounded-pill border border-primary text-center"
+                placeholder="Pick A Date*">
+            </div>
+            <div class="col-lg-3 col-md-4 col-sm-12">
+              <input type="text" class="form-control rounded-pill border border-primary text-center"
+                placeholder="Zip Code*">
+            </div>
+
+            <div class="col-lg-3 col-md-12">
+              <button class="btn btn-primary text-white rounded-pill border border-primary w-100 py-2">
+                Search
+                <img src="./images/icon/arrows.svg" alt="">
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="shape">
+      <img src="./images/icon/rectangle 2.svg" alt="">
+    </div>
+
+    <section class=" container about-section py-5">
+
+      <div class="row align-items-center g-4">
+
+        <!-- Left Images -->
+        <div class="col-lg-6 col-md-12">
+          <div class="row align-items-center g-3 about-images">
+
+            <div class="col-7">
+              <img src="./images/destination/Rectangle 1.svg" class="img-fluid about-main-img" alt="Travel">
+            </div>
+
+            <div class="col-5">
+
+              <img src="./images/destination/Asset 1 1.svg" class="img-fluid about-small-img mb-3" alt="Travel">
+
+              <img src="./images/destination/Rectangle 14306.svg" class="img-fluid about-small-img" alt="Adventure">
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Right Content -->
+        <div class="col-lg-6">
+
+          <p class="about-subtitle travel text-primary mb-1">Get About Us</p>
+
+          <h2 class="fw-bold  mb-3">More About Travelsy</h2>
+
+          <p class="travel-p lh-lg">
+            Amet cursus sit amet dictum. At erat pellentesque adipiscing commodo. Sit amet volutpat consequat mauris
+            nunc congue nisi
+            vitae suscipit. In arcu cursus euismod quis viverra nibh cras pulvinar. Vulputate eu sceler felis
+            imperdiet proin fermentum.
+            Arcu vitae nunc sed velit.
+          </p>
+
+          <p class="travel-p lh-lg">
+            Rutrum quisque non tellus orci ac. Varius vel pharetra vel turpis nunc eget lorem dolor sed Interdum
+            posuere lorem ipsum dolor sit.
+            Egestas maecenas pheretra convallis posure morbi.
+          </p>
+
+          <ul class="list-unstyled">
+            <li class="mb-2 text-secondary">
+              <img src="./images/icon/arrow.svg" alt="">
+              Donec adipiscing tristique risus nec feugiat in
+            </li>
+            <li class="mb-2 text-secondary">
+              <img src="./images/icon/arrow.svg" alt="">
+              Donec adipiscing tristique risus nec feugiat in
+            </li>
+            <li class="mb-2 text-secondary">
+              <img src="./images/icon/arrow.svg" alt="">
+              Donec adipiscing tristique risus nec feugiat in
+            </li>
+          </ul>
+          <!-- <div class="about-plane">
+        <img src="./images/logo/line.svg" class="plane-line" alt="">
+        <img src="./images/logo/aero.svg" class="plane-icon" alt="">
+      </div> -->
+
+          <button class="btn btn-primary text-white rounded-pill px-4 py-2 mt-2">
+            Read More
+            <img src="./images/icon/arrows.svg" alt="">
+          </button>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <!-- Popular Hotels Section -->
+    <section class="popular-hotels">
+      <div class="container">
+
+        <div class="text-center section-title">
+          <span>Top Destinations</span>
+          <h2>Popular Hotels For Booking</h2>
+        </div>
+
+        <div class="row justify-content-center g-4">
+
+          <!-- Card 1 -->
+          <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+            <div class="hotel-card">
+              <img src="./images/destination/Blog Image.svg" alt="Hotel" class="img-fluid">
+
+              <h5>Some Amazing Title Here</h5>
+
+              <p>
+                Lorem ipsum dolor sit amet, alina adipisci elite.
+                Egestas elementum enim netus amet turpis lectus.
+              </p>
+
+              <div class="hotel-info">
+                <span><img src="./images/icon/locat.svg" alt="location"> Museums</span>
+                <span><img src="./images/icon/Vector.svg" alt="person"> 12 Person Capacity</span>
+              </div>
+
+              <div class="hotel-price">
+                <h3>$150/<small>Per Night</small></h3>
+                <a href="#" class="arrow-btn">
+                  <img src="./images/icon/arrows.svg" alt="">
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="hotel-card">
+              <img src="./images/destination/Blog Image (1).svg" alt="Hotel" class="img-fluid">
+
+              <h5>Some Amazing Title Here</h5>
+
+              <p>
+                Lorem ipsum dolor sit amet, alina adipisci elite.
+                Egestas elementum enim netus amet turpis lectus.
+              </p>
+
+              <div class="hotel-info">
+                <span><img src="./images/icon/locat.svg" alt="location"> Museums</span>
+                <span><img src="./images/icon/Vector.svg" alt="person"> 12 Person Capacity</span>
+              </div>
+
+              <div class="hotel-price">
+                <h3>$150/<small>Per Night</small></h3>
+                <a href="#" class="arrow-btn">
+                  <img src="./images/icon/arrows.svg" alt="">
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="hotel-card">
+              <img src="./images/destination/Blog Image (2).svg" alt="Hotel" class="img-fluid">
+
+              <h5>Some Amazing Title Here</h5>
+
+              <p>
+                Lorem ipsum dolor sit amet, alina adipisci elite.
+                Egestas elementum enim netus amet turpis lectus.
+              </p>
+
+              <div class="hotel-info">
+                <span><img src="./images/icon/locat.svg" alt="location"> Museums</span>
+                <span><img src="./images/icon/Vector.svg" alt="person"> 12 Person Capacity</span>
+              </div>
+
+              <div class="hotel-price">
+                <h3>$150/<small>Per Night</small></h3>
+                <a href="#" class="arrow-btn">
+                  <img src="./images/icon/arrows.svg" alt="">
+                </a>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+
+
+        <!-- <div class="slider-btn">
+          <span>←</span>
+          <span>→</span>
+        </div> -->
+
+      </div>
+
+
+    </section>
+
+
+    <!-- Statistics Section -->
+    <section class="hotel-stats">
+      <!-- <div class="shape right">
+                <img src="./images/icon/rectangle 3.svg" alt="">
+              </div> -->
+      <div class="container">
+        <div class="row justify-content-center g-3">
+
+          <div class="col-lg-2 col-md-3 col-6">
+            <div class="stats-card">
+              <div class="stats-icon">
+                <img src="./images/icon/noun-hotel-1998165 1.svg" alt="">
+              </div>
+              <h2>1000+</h2>
+              <p>Hotel</p>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-3 col-6">
+            <div class="stats-card">
+              <div class="stats-icon">
+                <img src="./images/icon/noun-bed-1181919 1.svg" alt="">
+              </div>
+              <h2>4500+</h2>
+              <p>Rooms Available</p>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-3 col-6">
+            <div class="stats-card">
+              <div class="stats-icon">
+                <img src="./images/icon/noun-beach-1263267 1.svg" alt="">
+              </div>
+              <h2>30+</h2>
+              <p>Beaches View</p>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-3 col-6">
+            <div class="stats-card">
+              <div class="stats-icon">
+                <img src="./images/icon/people.svg" alt="">
+              </div>
+              <h2>8000+</h2>
+              <p>Guests</p>
+            </div>
+
+          </div>
+        </div>
+
+
+      </div>
+
+    </section>
+
+    <!-- Event Categories Section -->
+    <section class="event-section py-5">
+      <div class="text-center section-title">
+        <span>Best Places for Your Party</span>
+        <h2>Place That Accommodates Your Guest</h2>
+      </div>
+
+      <div class="event-slider d-flex justify-content-center gap-4">
+        <div class="event-card">
+          <img src="./images/destination/Rectangle 14315.svg" alt="Wedding">
+          <h4>Wedding</h4>
+        </div>
+
+        <div class="event-card">
+          <img src="./images/destination/Rectangle 14316.svg" alt="Birthday">
+          <h4>Birthday</h4>
+        </div>
+
+        <div class="event-card">
+          <img src="./images/destination/Rectangle 14317.svg" alt="Corporate">
+          <h4>Corporate</h4>
+        </div>
+
+        <div class="event-card">
+          <img src="./images/destination/Rectangle 14318.svg" alt="Baby Shower">
+          <h4>Baby Shower</h4>
+        </div>
+      </div>
+
+      <!-- <div class="slider-btn">
+        <span>←</span>
+        <span>→</span>
+      </div> -->
+    </section>
+
+
+    <!-- Testimonials Section -->
+    <section class="testimonial-section py-5 ">
+
+      <div class="shape">
+        <img src="./images/icon/rectangle 2.svg" alt="">
+      </div>
+
+      <div class="text-center section-title">
+        <span>Testimonials</span>
+        <h2>What Our Traveler Say's</h2>
+      </div>
+
+      <div class="row align-items-center testimonial-content">
+
+        <div class="col-lg-7 col-md-12">
+          <div class="testimonial-images">
+            <img src="./images/banner/Image-girl.svg" alt="Traveler">
+            <img src="./images/banner/Image-girl1.svg" alt="Traveler">
+            <img src="./images/banner/image-boy.svg" alt="Traveler" class="active-user">
+          </div>
+        </div>
+
+        <div class="col-lg-5 col-md-12">
+          <div class="testimonial-info">
+            <h5>Tommy Murphy</h5>
+            <span>Global Directives Architect</span>
+
+            <p>
+              Donec adipiscing tristique risus nec feugiat in.
+              Ullamcorper morbi tincidunt ornare massa eget
+              egestas purus viverra. Pharetra sit amet aliquam
+              id diam maecenas ultricies mi eget.
+              Aenean euismod elementum nisi quis eleifend.
+              Sit amet facilisis magna etiam tempor orci.
+            </p>
+
+            <button class="testimonial-arrow">
+              <img src="./images/icon/arrows.svg" alt="">
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Travel Banner Section -->
+    <section class="travel-banner">
+      <img src="./images/destination/Rectangle 14321.svg" alt="">
+
+      <div class="travel-banner-content">
+        <h2>Are You Ready To<br>Travel? Remember Us !!</h2>
+
+        <p>
+          Amet nisl purus in mollis nunc. Blandit libero volutpat sedcras ornare arcu. In pellentesque massa placerat
+          duis
+          ultricies lacus sed. Nisl suscipit adipiscing bibendum est ultricies integer quis auctor. Id consectetur purus
+          ut faucibus pulvinar elementum integer enim.
+        </p>
+
+        <button class="btn btn-light rounded-pill px-4">
+          Book Now
+          <img src="./images/icon/b-arrow.svg" alt="">
+        </button>
+      </div>
+    </section>
+
+
+    <!-- Latest Blogs Section -->
+    <section class="latest-blog py-5">
+
+      <div class="text-center section-title">
+        <span>Latest News</span>
+        <h2>Read Latest Blogs</h2>
+      </div>
+
+      <div class="row justify-content-center g-4 align-items-stretch">
+
+        <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+          <div class="blog-card">
+            <img src="./images/banner/Image-girl-2.svg" alt="Blog">
+            <div class="blog-content">
+              <h5>Journeys Are Best Measured In New Friends</h5>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur
+                adipiscing elit. Ut elit tellus, luctus nec
+                ullamcorper mattis.
+              </p>
+              <a href="#">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="blog-card">
+            <img src="./images/destination/pillow-image.svg" alt="Blog">
+            <div class="blog-content">
+              <h5>A Lot Of Traveling Turns You Into A Storyteller</h5>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur
+                adipiscing elit. Ut elit tellus, luctus nec
+                ullamcorper mattis.
+              </p>
+              <a href="#">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="blog-card">
+            <img src="./images/destination/Image-beach.svg" alt="Blog">
+            <div class="blog-content">
+              <h5>Travel Makes One Modest And Opened To Ideas</h5>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur
+                adipiscing elit. Ut elit tellus, luctus nec
+                ullamcorper mattis.
+              </p>
+              <a href="#">Read More</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+  <footer class="footer position-relative">
+
+    <!-- ===== Newsletter ===== -->
+    <div class="container newsletter-wrap">
+      <div class="newsletter bg-primary text-white rounded-4 p-4 p-lg-5">
+        <div class="row align-items-center g-3">
+
+          <div class="col-lg-6">
+            <h3 class="newsletter-title mb-0">Subscribe for <br> Latest Newsletter</h3>
+          </div>
+
+          <div class="col-lg-6">
+            <form class="d-flex gap-2">
+              <input type="email" class="form-control rounded-pill border-0 px-4" placeholder="Your Email Address">
+              <button type="submit" class="btn btn-light rounded-pill px-4 fw-bold text-primary">Subscribe</button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== 4 Columns ===== -->
+    <div class="footer-main pt-7">
+      <div class="container py-5">
+        <div class="row g-4">
+
+          <!-- 1: logo -->
+          <div class="col-lg-4 col-md-6">
+            <a class="logo text-primary fw-bold text-decoration-none d-block mb-3" href="#">Travel<span
+                class="text-dark">sy</span></a>
+            <p class="text-secondary small mb-4">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+            </p>
+            <div class="d-flex gap-2">
+              <a href="#"
+                class="footer-social bg-primary rounded-circle d-flex align-items-center justify-content-center text-white">
+                <img src="./images/icon/f-facebook.svg" alt="">
+              </a>
+              <a href="#"
+                class="footer-social bg-primary rounded-circle d-flex align-items-center justify-content-center text-white">
+                <img src="./images/icon/f-twiter.svg" alt="">
+              </a>
+              <a href="#"
+                class="footer-social bg-primary rounded-circle d-flex align-items-center justify-content-center text-white">
+                <img src="./images/icon/f-youtube.svg" alt="">
+              </a>
+              <a href="#"
+                class="footer-social bg-primary rounded-circle d-flex align-items-center justify-content-center text-white">
+                <img src="./images/icon/f-insta.svg" alt="">
+              </a>
+            </div>
+          </div>
+
+          <!-- 2: Quick Links -->
+          <div class="col-lg-2 col-md-6 col-6">
+            <h6 class="footer-heading fw-bold mb-3">Quick Links</h6>
+            <ul class="list-unstyled small">
+              <li class="mb-2"><a href="#" class="footer-link">Home</a></li>
+              <li class="mb-2"><a href="#" class="footer-link">About Us</a></li>
+              <li class="mb-2"><a href="#" class="footer-link">Host A Venue</a></li>
+              <li class="mb-2"><a href="#" class="footer-link">Blog</a></li>
+              <li class="mb-2"><a href="#" class="footer-link">Hotel</a></li>
+              <li class="mb-2"><a href="#" class="footer-link">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <!-- 3: Get In Touch -->
+          <div class="col-lg-3 col-md-6 col-6">
+            <h6 class="footer-heading fw-bold mb-3">Get In Touch</h6>
+
+            <div class="d-flex gap-2 mb-3 small">
+              <span
+                class="footer-icon bg-primary rounded-circle d-flex align-items-center justify-content-center text-white">
+                <img src="./images/icon/call icon.svg" alt="call"></span>
+              <span class="text-secondary">+1 12345 67890</span>
+            </div>
+            <div class="d-flex gap-2 mb-3 small">
+              <span
+                class="footer-icon bg-primary rounded-circle d-flex align-items-center justify-content-center text-white">
+                <img src="./images/icon/sms.svg" alt="icon"></span>
+              <span class="text-secondary">example@gmail.com</span>
+            </div>
+            <div class="d-flex gap-2 small">
+              <span
+                class="footer-icon bg-primary rounded-circle d-flex align-items-center justify-content-center text-white flex-shrink-0">
+                <img src="./images/icon/f-location.svg" alt="icon"></span>
+              <span class="text-secondary">1014 N Main St, Miami, Oklahoma, 74354, United States</span>
+            </div>
+          </div>
+
+          <!-- 4: Instagram -->
+          <div class="col-lg-3 col-md-6">
+            <h6 class="footer-heading fw-bold mb-3">Follow Us On @instagram</h6>
+            <div class="row g-2">
+              <div class="col-4"><img src="./images/destination/insta-1.svg" alt="" class="insta-img w-100"></div>
+              <div class="col-4"><img src="./images/destination/insta-2.svg" alt="" class="insta-img w-100">
+              </div>
+              <div class="col-4"><img src="./images/destination/insta-3.svg" alt="" class="insta-img w-100">
+              </div>
+              <div class="col-4"><img src="./images/destination/insta-4.svg" alt="" class="insta-img w-100">
+              </div>
+              <div class="col-4"><img src="./images/destination/insta-5.svg" alt="" class="insta-img w-100"></div>
+              <div class="col-4"><img src="./images/destination/insta-6.svg" alt="" class="insta-img w-100"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Copyright ===== -->
+    <div class="bg-primary text-white text-center py-2 px-3">
+      <p>
+        © 2023 All rights reserved
+      </p>      
+    </div>
+
+  </footer>
+
+
+
+  <!-- Swiper JS -->
+  <!-- <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script> -->
+
+  <!-- Initialize Swiper -->
+  <!-- <script>
+      var swiper = new Swiper('.produstSwiper', {
+        slidesPerView: 1,
+        spaceBetween: 10,
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+        breakpoints: {
+          640: {
+            slidesPerView: 2,
+            spaceBetween: 20,
+          },
+          768: {
+            slidesPerView: 4,
+            spaceBetween: 40,
+          },
+          1024: {
+            slidesPerView: 5,
+            spaceBetween: 50,
+          },
+        },
+      });
+    </script> -->
+
+
+</body>
+
+</html>
